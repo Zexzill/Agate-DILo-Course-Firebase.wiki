@@ -116,5 +116,9 @@ Google player service menyediakan fitur save to cloud yang dapat mempermudah dev
 
 # 3.3.3 Selected Implementation Firebase
 
-Firebase memiliki kapasitas storage yang lebih besar dan dapat menganalisa data dari player sementara google play service hanya me-limit save data string sebesar 200 character dan kecepatan save load yang cukup lamban.
+Firebase memiliki kapasitas storage yang lebih besar dan dapat menganalisa data dari player sementara google play service hanya me-limit save data string sebesar 200 character dan kecepatan save load yang cukup lamban(dikarenakan seharusnya digunakan untuk menyimpan id player saja).
+
+### 4 Technical Design
+
+## 4.1 Class Diagram
 
