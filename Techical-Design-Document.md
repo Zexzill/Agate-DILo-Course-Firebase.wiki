@@ -122,3 +122,4 @@ Firebase memiliki kapasitas storage yang lebih besar dan dapat menganalisa data 
 
 ## 4.1 Class Diagram
 
+![class diagram](https://discord.com/channels/904877054502244382/904877054502244385/908600385764220959)
