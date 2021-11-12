@@ -122,4 +122,71 @@ Firebase memiliki kapasitas storage yang lebih besar dan dapat menganalisa data 
 
 ## 4.1 Class Diagram
 
-![class diagram](https://discord.com/channels/904877054502244382/904877054502244385/908600385764220959)
+![Class Diagram](https://cdn.discordapp.com/attachments/904877054502244385/908600394282860564/IncrementalGameClassDiagram.jpg)
+
+## 4.2 Activity Diagram
+
+![Activity Diagram](https://cdn.discordapp.com/attachments/904877054502244385/908600385541918720/IncrementalGameActivityDiagram.png)
+
+### 5 Administrative Data
+
+## 5.1 Server
+
+Host IP : 
+
+Domain Name :
+
+Username : 
+
+Password : 
+
+## 5.2 Database
+
+Host IP : 
+
+Domain Name : 
+
+Server Username : 
+
+Server Password : 
+
+DB username : 
+
+DB password : 
+
+## 5.3 Other
+
+Google store account : 
+
+Apple Developer id : 
+
+Username : 
+
+Password : 
+
+### 6 Reusable Codes
+
+## Modul Achievement
+
+# 6.1.1 Description
+
+Modul ini digunakan untuk mengatur achievement mulai dari nama, tipe, value, dan juga dapat mengatur kapan achievement A dimunculkan dan achievement B dimunculkan diwaktu bersamaan maupun tidak bersamaan
+ 
+Modul ini terdiri dari class bernama  AchievementController dan AchievementData
+
+# 6.1.2 How to use
+
+Cara menggunakan modul ini ialah dengan class AchievementController yaitu mengatur data data yang ada pada class AchievementData dan AchievementController dapat dipanggil pada class lain untuk penjadwalan munculnya achievement. Developer sewaktu waktu dapat mengubah data achievement pada inspector dalam Unity dengan mengklik objek yang memiliki script AchievementController dan mengubah isi data achievement sesuai dengan game yang ingin di garap. 
+
+## 6.2 Module analytics
+
+# 6.2.1 Description
+
+Modul ini digunakan untuk menyediakan function analytics dimana developer nantinya dapat mengamati user behavior saat game sudah rilis dan mengetahui apa saja yang player lebih sering lakukan saat bermain game.
+
+# 6.2.2 How to use
+
+Cara menggunakan modul ini cukup mudah, karena semua method dan function untuk menjalankan analytics sudah ada dan hanya perlu memanggil method public tersebut dalam class lain dengan mengisi parameter yang ada pada method tersebut. Hal lain yang diperlu diperhatikan cukup menginstal plugin firebase analytics sebagai syarat untuk menggunakan modul ini.
+
+### 7 Other Notes
+
