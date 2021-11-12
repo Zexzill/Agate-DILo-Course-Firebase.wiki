@@ -25,10 +25,15 @@ Incremental game di tujukan kepada pemain idle yang memiliki waktu sedikit sehin
 ## 1.2 Project Scope
 
 - save/load local data
+
 - save/load cloud data
+
 - collect gold
+
 - unlock resource (membuka resource untuk memperoleh gold lebih banyak)
+
 - upgrade resource (menaikan income gold baik tap/auto)
+
 - achievement (player mendapat achievement saat meng-unlock resource baru)
 
 ### 2 Technical Overview
@@ -36,11 +41,13 @@ Incremental game di tujukan kepada pemain idle yang memiliki waktu sedikit sehin
 ## 2.1 Target System Requirements
 
 **Platform/OS**: Android 4.1 API level 16
+
 **RAM**: 100MB
 
 ## 2.2 Tools Used
 
 Android Studio | Ver 3.5
+
 Unity | Ver 2018.3.3f1
 
 ## 2.3 Engines & Middleware
