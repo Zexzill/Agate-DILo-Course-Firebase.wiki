@@ -1,18 +1,16 @@
-## Technical Design Document
+### Technical Design Document
 ***
-# Incremental Game
+## Incremental Game
 
 ### Content version history
 
-Time [Ver] Author [Changes/improvement]
+06-11-2021 ver0.1 [Initial Document]
 
-06-11-2021 [0.1] DILo [Initial Document]
+06-11-2021 ver0.2 [Added local save data]
 
-06-11-2021 [0.1] DILo [Added local save data]
+07-11-2021 ver0.3 [Firebase integrate]
 
-07-11-2021 [0.1] DILo [Firebase integrate]
+08-11-2021 ver0.4 [Added save/load cloud data]
 
-08-11-2021 [0.1] DILo [Added save/load cloud data]
-
-09-11-2021 [0.1] DILo [Bug fixes]
+09-11-2021 ver0.5 [Bug fixes]
 
